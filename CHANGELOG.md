@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.0.6
+
+- Upgrade `fhir_r4` to `^0.19.1`.
+
 ## 0.0.5
 
 - Upgrade `fhir_r4` to `^0.14.0`.
